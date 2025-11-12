@@ -1,5 +1,5 @@
 # **Hola soy Roberto González**👋
-   Soy estudiante de ingeniería en computacion en la Universidasd de Guadalajara 
+   Soy estudiante de ingeniería en computacion en la Universidad de Guadalajara 
 ## **Tecnologías e intereses** 
    * Me gustaria aprender sobre el área de Ciberseguridad y redes
    * A corto plazo me interesa aprender mas sobre programación y el funcionanmiento de las comunacaciones.
